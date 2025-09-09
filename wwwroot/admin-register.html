@@ -1,0 +1,24 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Регистрация Админа</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="admin-register.css">
+</head>
+<body>
+<div class="admin-register-container">
+    <h2>Регистрация администратора</h2>
+    <form id="adminRegisterForm">
+        <input type="text" id="name" placeholder="Имя" required>
+        <input type="text" id="surname" placeholder="Фамилия" required>
+        <input type="text" id="username" placeholder="Логин" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="password" id="password" placeholder="Пароль" required>
+        <button type="submit">Зарегистрировать</button>
+    </form>
+    <div id="result"></div>
+</div>
+<script src="admin-register.js"></script>
+</body>
+</html>

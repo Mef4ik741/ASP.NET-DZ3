@@ -1,0 +1,62 @@
+﻿body {
+    background: linear-gradient(120deg, #5f2c82, #49a09d);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+.admin-register-container {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 6px 32px rgba(0,0,0,0.14);
+    padding: 32px 24px;
+    width: 340px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.admin-register-container h2 {
+    margin-bottom: 18px;
+    color: #5f2c82;
+}
+#adminRegisterForm {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+#adminRegisterForm input {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: border 0.2s;
+}
+#adminRegisterForm input:focus {
+    border: 1.5px solid #49a09d;
+    outline: none;
+}
+#adminRegisterForm button {
+    margin-top: 10px;
+    padding: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #5f2c82, #49a09d);
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+#adminRegisterForm button:hover {
+    background: linear-gradient(90deg, #49a09d, #5f2c82);
+}
+#result {
+    margin-top: 14px;
+    font-size: 0.98rem;
+    min-height: 22px;
+    color: #d7263d;
+    text-align: center;
+}
